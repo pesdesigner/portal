@@ -1,0 +1,16 @@
+# Ignorar arquivos do sistema e IDEs
+. .vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+Thumbs.db
+.DS_Store
+
+# Ignorar dados locais do Docker (caso crie pastas locais)
+**/postgres_data/
+
+# Ignorar o docker-compose real com senhas locais
+**/infra/docker-compose.yml
