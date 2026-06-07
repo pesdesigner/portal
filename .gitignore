@@ -14,3 +14,8 @@ Thumbs.db
 
 # Ignorar o docker-compose real com senhas locais
 **/infra/docker-compose.yml
+# Ignorar arquivos de contexto
+*.txt
+
+# Ignorar arquivo de configuração com senhas locais
+**/backend/src/main/resources/application.properties
