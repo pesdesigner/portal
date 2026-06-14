@@ -13,7 +13,13 @@ Plataforma web dinâmica sobre o universo dos jogos eletrônicos, cobrindo desde
 
 ## 📌 Histórico de Versões
 
-### 🟢 v0.2.0 (Persistência com Docker, JPA e Endpoints Iniciais) - *Atual*
+### 🟡 v0.3.0 (Estrutura do Front-end, Rotas e Integração com API)
+Esta versão inicializa o ecossistema do React com TypeScript e implementa o consumo dinâmico do feed de notícias.Inicialização: Configuração do boilerplate do projeto via Vite e mapeamento manual das diretivas do Tailwind CSS para suporte a fontes e estilos personalizados.
+Sistema de Rotas: Implementação do react-router-dom para navegação SPA entre as páginas de Home, Arcade de Minigames e Painel Administrativo.
+Componentes Globais: Criação de uma Navbar responsiva com indicador de página ativa (useLocation) e um Footer estruturado com ícones utilitários da biblioteca lucide-react.Identidade Visual Dinâmica: Desenvolvimento do componente GameCard com renderização condicional dupla (estilo moderno New Game com efeitos translúcidos vs. estilo nostálgico Retro Game com estética pixel e alto contraste).
+Consumo de API: Centralização do cliente HTTP com Axios em src/config/api.ts e refatoração da Home para renderizar um layout de grid assimétrico com post em destaque (Hero), consumindo dados em tempo real do Spring Boot.
+
+### 🟢 v0.2.0 (Persistência com Docker, JPA e Endpoints Iniciais) 
 Esta versão integra o ecossistema do Back-end ao banco de dados relacional e expõe as primeiras APIs.
 * **Infraestrutura:** Configuração do ambiente isolado de banco de dados com Docker e Docker Compose na porta `5440`.
 * **Modelo de Dados:** Criação do mapeamento objeto-relacional (JPA) para as tabelas de posts (`tb_posts`) e categorias (`tb_categories`) no pacote `com.portal.backend.domain.entity`.
